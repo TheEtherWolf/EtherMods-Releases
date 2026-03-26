@@ -1,0 +1,12 @@
+{
+  "modlistmod": {
+    "version": "1.1.0",
+    "jar": "Ethers-Mod-Matcher/Ethers-Mod-Matcher-1.1.0.jar",
+    "changelog": "Chat integration, foolproof Modrinth downloads, GLFW clipboard"
+  },
+  "modvault": {
+    "version": "1.0.0",
+    "jar": "Ethers-Vault/Ethers-Vault-1.0.0.jar",
+    "changelog": "Initial release — automatic mods folder backup and restore"
+  }
+}
